@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mohsen Sayed Hassan | Python Backend Developer</title>
-  <meta name="description" content="Python backend developer: Django, Flask, Odoo, PostgreSQL, JavaScript, GPS tracking, and REST APIs.">
+  <meta name="description" content="Python backend developer: Django, Flask, Odoo, PostgreSQL, GPS tracking, Salla, Geidea, EdfaPay, Majd Pay, and Pickappo.">
   <style>
     :root {
       --bg: #070b12;
@@ -69,7 +69,7 @@
     <header class="hero">
       <h1>Mohsen Sayed Hassan</h1>
       <p class="subtitle">Python Backend Developer · Django · Flask · Odoo</p>
-      <p class="muted">Technical Team Leader at CTIT Software. 7 years building production systems in Python, PostgreSQL, JavaScript, and REST APIs, including GPS fleet tracking and last-mile courier tracking.</p>
+      <p class="muted">Technical Team Leader at CTIT Software. 7 years building production systems in Python, PostgreSQL, JavaScript, and REST APIs, including GPS fleet tracking, Pickappo courier tracking, Salla sync, and payments through Geidea, EdfaPay, and Majd Pay.</p>
       <div class="contacts muted">
         <span>+20 127 752 3059</span>
         <a href="mailto:dev.odooerp@gmail.com">dev.odooerp@gmail.com</a>
@@ -86,6 +86,11 @@
         <span class="badge">JavaScript</span>
         <span class="badge">GPS / Geofencing</span>
         <span class="badge">REST APIs</span>
+        <span class="badge">Salla</span>
+        <span class="badge">Geidea</span>
+        <span class="badge">EdfaPay</span>
+        <span class="badge">Majd Pay</span>
+        <span class="badge">Pickappo</span>
       </div>
     </header>
 
@@ -102,12 +107,28 @@
         <p><a href="https://github.com/odoo00/school-bus-tracker">github.com/odoo00/school-bus-tracker</a></p>
       </article>
       <article class="card">
-        <h3>Courier and Last-Mile Tracking</h3>
-        <p class="muted">Python/REST tracking for delivery captains. The order is dispatched, then followed through assigned, picked up, on the way, arrived, and delivered. Captain identity and live latitude/longitude stay in sync, with distance and duration on the tracking page. Webhooks update status immediately, and scheduled polling covers missed events.</p>
+        <h3>Pickappo Courier and Last-Mile Tracking</h3>
+        <p class="muted">Python/REST link from POS orders to Pickappo. The delivery is dispatched, then followed through assigned, picked up, on the way, arrived, and delivered. Captain identity and live latitude/longitude stay in sync on a tokenized tracking page. Webhooks update status immediately, and scheduled polling covers missed events.</p>
       </article>
       <article class="card">
-        <h3>REST Application Gateway</h3>
-        <p class="muted">Reusable Python API layer with JWT, scopes, rate limits, webhooks, and audit logs for mobile apps and external systems.</p>
+        <h3>Salla Marketplace Sync</h3>
+        <p class="muted">OAuth connection and signed webhooks for multi-store Saudi merchants. Products, variants, orders, stock, payments, and delivery status sync both ways on a channel above 500,000 orders per month. Repeated webhook events are logged and ignored so the same Salla order is not created twice.</p>
+      </article>
+      <article class="card">
+        <h3>Geidea Payments</h3>
+        <p class="muted">Payment links from sales orders, invoices, and customer payments, sent by email and WhatsApp. A signed webhook and status polling confirm Mada, Visa, Mastercard, Amex, and Apple Pay, then reconcile the payment. A POS path collects Geidea terminal payments without POSBox.</p>
+      </article>
+      <article class="card">
+        <h3>EdfaPay Checkout and SoftPOS</h3>
+        <p class="muted">Hosted checkout for website, portal, sales orders, and invoices, with HMAC-SHA256 webhook checks, 3-D Secure return URLs, and partial or full refunds. SoftPOS adds Android tap-to-pay inside POS and stores the RRN and authorization code on the receipt.</p>
+      </article>
+      <article class="card">
+        <h3>Majd Pay E-Bill</h3>
+        <p class="muted">Customer invoices are pushed to Majd Pay as e-bills after a JWT session from client ID and API key. The integration creates, updates, approves, or deletes the bill, then refreshes created, approved, paid online, paid offline, and rejected states. The invoice keeps the Majd bill ID, status, and QR until a scheduled job sees the bill paid or closed.</p>
+      </article>
+      <article class="card">
+        <h3>REST Gateway and other CTIT connectors</h3>
+        <p class="muted">JWT gateway with application scopes, rate limits, webhooks, and audit logs. Other production connectors include Zid order and product sync, Tabby buy-now-pay-later, NearPay POS terminals, ZATCA invoice controls, and Aramex and RedBox shipping.</p>
       </article>
     </section>
 
@@ -123,7 +144,7 @@
       <div class="job">
         <div class="job-head"><span class="role">Senior Python / Odoo Developer · CTIT Software</span><span class="muted">Nov 2022 – Nov 2025</span></div>
         <ul class="muted">
-          <li>Delivered production Python systems, REST integrations, courier tracking, and high-volume order sync.</li>
+          <li>Delivered Salla sync, Geidea and EdfaPay payments, Majd Pay e-bills, Pickappo courier tracking, and the REST gateway.</li>
           <li>Tuned PostgreSQL for multi-branch workloads and built JavaScript operational screens.</li>
         </ul>
       </div>
@@ -139,7 +160,7 @@
 
     <section>
       <h2>Skills</h2>
-      <p class="muted">Python, Django, Flask, Odoo ORM, PostgreSQL, JavaScript, HTML/CSS, REST, webhooks, GPS ingestion, geofencing, Leaflet, Git, Linux, Docker.</p>
+      <p class="muted">Python, Django, Flask, Odoo ORM, PostgreSQL, JavaScript, HTML/CSS, REST, OAuth, JWT, signed webhooks, GPS ingestion, geofencing, Leaflet, Git, Linux, Docker.</p>
     </section>
 
     <section>
