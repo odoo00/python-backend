@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohsen Sayed Hassan | Python Backend Developer</title>
+  <meta name="description" content="Python backend developer: Django, Flask, Odoo, PostgreSQL, JavaScript, GPS tracking, and REST APIs.">
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --surface2: #151d2e;
+      --border: #243044;
+      --text: #eef2f7;
+      --muted: #93a4b8;
+      --accent: #3b82f6;
+      --accent2: #60a5fa;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 2.5rem 1.25rem 3.5rem; }
+    .hero, section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.6rem;
+      margin-bottom: 1.1rem;
+    }
+    h1 { font-size: 2rem; letter-spacing: -.02em; }
+    .subtitle { color: var(--accent2); font-weight: 600; margin: .25rem 0 .4rem; }
+    .muted { color: var(--muted); }
+    .contacts, .badges { display: flex; flex-wrap: wrap; gap: .55rem 1rem; margin-top: .9rem; }
+    .badge {
+      background: rgba(59,130,246,.12);
+      border: 1px solid rgba(59,130,246,.28);
+      color: var(--accent2);
+      padding: .25rem .7rem;
+      border-radius: 999px;
+      font-size: .8rem;
+    }
+    h2 {
+      font-size: .95rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: .8rem;
+      padding-bottom: .45rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 { font-size: 1.02rem; margin: .2rem 0 .35rem; }
+    ul { padding-left: 1.15rem; }
+    li { margin: .28rem 0; }
+    .job { margin-bottom: 1rem; }
+    .job-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .role { font-weight: 700; }
+    .card { background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.05rem; margin-top: .8rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <h1>Mohsen Sayed Hassan</h1>
+      <p class="subtitle">Python Backend Developer · Django · Flask · Odoo</p>
+      <p class="muted">Technical Team Leader at CTIT Software. 7 years building production systems in Python, PostgreSQL, JavaScript, and REST APIs, including GPS fleet tracking and last-mile courier tracking.</p>
+      <div class="contacts muted">
+        <span>+20 127 752 3059</span>
+        <a href="mailto:dev.odooerp@gmail.com">dev.odooerp@gmail.com</a>
+        <a href="https://www.linkedin.com/in/mohsen-sayed-hassan-12856a2a7">LinkedIn</a>
+        <a href="https://github.com/odoo00">GitHub</a>
+        <a href="https://github.com/odoo00/school-bus-tracker">School bus tracker</a>
+      </div>
+      <div class="badges">
+        <span class="badge">Python</span>
+        <span class="badge">Django</span>
+        <span class="badge">Flask</span>
+        <span class="badge">Odoo</span>
+        <span class="badge">PostgreSQL</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">GPS / Geofencing</span>
+        <span class="badge">REST APIs</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p class="muted">I build backend systems that operations teams can trust during peak load: trip scheduling, live vehicle state, delay detection, courier status, and the APIs that keep mobile apps in sync. My production work is Python across Django, Flask, and Odoo, with PostgreSQL as the system of record and JavaScript for the operator screens.</p>
+    </section>
+
+    <section>
+      <h2>Selected Solutions</h2>
+      <article class="card">
+        <h3>School Bus Tracking Control Center</h3>
+        <p class="muted">Django and PostgreSQL fleet system for morning pickup and afternoon drop-off. Live GPS shows where each bus is, when it arrived, and whether the trip is on time or delayed. A school geofence records enter and exit, and alerts cover delay, lost GPS signal, and unusual stops. Passenger count, route, stops, and driver stay attached to the trip so operators can follow student movement without reading raw coordinates.</p>
+        <p><a href="https://github.com/odoo00/school-bus-tracker">github.com/odoo00/school-bus-tracker</a></p>
+      </article>
+      <article class="card">
+        <h3>Courier and Last-Mile Tracking</h3>
+        <p class="muted">Python/REST tracking for delivery captains. The order is dispatched, then followed through assigned, picked up, on the way, arrived, and delivered. Captain identity and live latitude/longitude stay in sync, with distance and duration on the tracking page. Webhooks update status immediately, and scheduled polling covers missed events.</p>
+      </article>
+      <article class="card">
+        <h3>REST Application Gateway</h3>
+        <p class="muted">Reusable Python API layer with JWT, scopes, rate limits, webhooks, and audit logs for mobile apps and external systems.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="job-head"><span class="role">Technical Team Leader · CTIT Software</span><span class="muted">Nov 2025 – Present</span></div>
+        <ul class="muted">
+          <li>Own Python backend architecture and release quality across 15+ live projects.</li>
+          <li>Mentor 5 developers and set standards for APIs, JavaScript UI, and PostgreSQL performance.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head"><span class="role">Senior Python / Odoo Developer · CTIT Software</span><span class="muted">Nov 2022 – Nov 2025</span></div>
+        <ul class="muted">
+          <li>Delivered production Python systems, REST integrations, courier tracking, and high-volume order sync.</li>
+          <li>Tuned PostgreSQL for multi-branch workloads and built JavaScript operational screens.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="job-head"><span class="role">Senior Python / Odoo Developer · Capital ERP</span><span class="muted">May 2022 – Oct 2022</span></div>
+        <ul class="muted"><li>Custom Python modules and third-party API integrations for live environments.</li></ul>
+      </div>
+      <div class="job">
+        <div class="job-head"><span class="role">Senior Python / Odoo Developer · AlMoasher Business</span><span class="muted">Mar 2020 – May 2022</span></div>
+        <ul class="muted"><li>Python customizations, workflows, reports, and access rules for operating clients.</li></ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <p class="muted">Python, Django, Flask, Odoo ORM, PostgreSQL, JavaScript, HTML/CSS, REST, webhooks, GPS ingestion, geofencing, Leaflet, Git, Linux, Docker.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p>Bachelor of Science in Computers and Artificial Intelligence — Beni Suef University · June 2018</p>
+      <p class="muted">Arabic: Native · English: Professional Working Proficiency</p>
+    </section>
+  </main>
+</body>
+</html>
